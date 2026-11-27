@@ -50,3 +50,7 @@ I'm Hassan, a freelance web developer and designer. Wanna have a chat, get in to
 -   Github: https://github.com/hassanziz0012
 -   Twitter/X: https://x.com/nothassanaziz
 -   Discord: Hassan#3557 (itshassanaziz)
+
+## Author
+
+Built by [Hassan Aziz](https://hassandev.me).
